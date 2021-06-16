@@ -6,6 +6,8 @@ Welcome to the EasyLab wiki!
 2. Configure Ansible inventory with Proxmox servers (and credentials), configure what services to deploy.
 3. Run deploy lab playbook
 
+# Maybe?
+- https://github.com/netbox-community/netbox
 
 # Goals
 - Lab should have central inventory management
